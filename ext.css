@@ -1,0 +1,50 @@
+body {
+    font-family: Arial;
+    background-color: white;
+}
+.container {
+    width: 95%;
+    margin: 30px auto;
+    padding: 10px;
+    border: 1px solid black;
+    background-color: whitesmoke;
+}
+h1 {
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 24px;
+    padding: 10px;
+}
+.product {
+    width: 300px;
+    margin: 15px auto;
+    background-color: white;
+    padding: 10px;
+    border: 1px solid lightgray;
+}
+img {
+    width: 100%;
+    height: 250px;
+}
+h3 {
+    font-size: 14px;
+}
+p {
+    font-size: 12px;
+    color: gray;
+}
+.price {
+    color: green;
+    font-weight: bold;
+}
+del {
+    color: rgb(15, 10, 10);
+}
+button {
+    width: 100%;
+    background-color: blue;
+    color: white;
+    padding: 8px;
+    border: none;
+}
